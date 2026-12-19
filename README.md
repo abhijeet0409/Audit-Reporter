@@ -106,3 +106,15 @@ For permission or licensing inquiries, please contact the author directly.
 
 
 ## 📁 Repository Structure
+
+## Build directory
+
+Run these commands from a fresh clone. The application and its lockfile are in `kasparro-agentic-Abhijeet/`, not the repository root.
+
+```sh
+cd "kasparro-agentic-Abhijeet"
+pnpm install --frozen-lockfile
+pnpm run dev
+```
+
+Use the same directory as the base for a deployment build.
